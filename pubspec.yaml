@@ -1,0 +1,59 @@
+name: korecha_ride
+description: "Korecha Ride — passenger application for Android and iOS."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.2
+  provider: ^6.1.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  intl: ^0.19.0
+  google_fonts: ^6.2.1
+  phone_numbers_parser: ^9.2.4
+  geolocator: ^13.0.2
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.6
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/
+    - assets/splash/
+    - assets/launcher/
+    - assets/icon/
+
+# Launcher icon: 512px clean white bg + emblem for iOS/general Android.
+# Adaptive: transparent foreground on white background for Android 8+.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/korecha_icon_1024.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/adaptive_foreground.png"
+  remove_alpha_ios: true
+  web:
+    generate: false
+
+# Native OS splash: emblem icon on white background.
+flutter_native_splash:
+  color: "#FAFAF8"
+  image: assets/icon/splash_icon.png
+  fullscreen: true
+  android_12:
+    color: "#FAFAF8"
+    image: assets/icon/splash_icon.png
+    icon_background_color: "#FFFFFF"
